@@ -1,0 +1,6 @@
+|Name|Version|Install|Requirements|
+|----|:-----:|:-----:|------------|
+|[Global Redirect](https://www.drupal.org/project/globalredirect)|[7.x-1.5](https://www.drupal.org/project/globalredirect/releases/7.x-1.5)|[tar.gz (19.22 KB)](https://ftp.drupal.org/files/projects/globalredirect-7.x-1.5.tar.gz) / [zip (21.45 KB)](https://ftp.drupal.org/files/projects/globalredirect-7.x-1.5.zip)|-|
+|[Pathauto](https://www.drupal.org/project/pathauto)|[7.x-1.3](https://www.drupal.org/project/pathauto/releases/7.x-1.3)|[tar.gz (41.33 KB)](https://ftp.drupal.org/files/projects/pathauto-7.x-1.3.tar.gz) / [zip (46.96 KB)](https://ftp.drupal.org/files/projects/pathauto-7.x-1.3.zip)|Path<br />[Token](#token)|
+|[References](https://www.drupal.org/project/references)|[7.x-2.1](https://www.drupal.org/project/references/releases/7.x-2.1)|[tar.gz (38.96 KB)](https://ftp.drupal.org/files/projects/references-7.x-2.1.tar.gz) / [zip (46.81 KB)](https://ftp.drupal.org/files/projects/references-7.x-2.1.zip)|Field<br />Field SQL storage<br />Options|
+|<a name="token"></a>[Token](https://www.drupal.org/project/token)|[7.x-1.6](https://www.drupal.org/project/token/releases/7.x-1.6)|[tar.gz (43.36 KB)](https://ftp.drupal.org/files/projects/token-7.x-1.6.tar.gz) / [zip (48.47 KB)](https://ftp.drupal.org/files/projects/token-7.x-1.6.zip)|-|
