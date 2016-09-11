@@ -2,6 +2,9 @@
 
 Installed version of Drupal: 7.50
 
+## Coding standarts
+https://www.drupal.org/coding-standards
+
 ## Important modules
 
 |Name|Version|Install|Requirements|
