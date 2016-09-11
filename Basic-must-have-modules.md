@@ -1,5 +1,5 @@
 |Name|Version|Install|Requirements|
 |----|:-----:|:-----:|------------|
 |[IMCE](https://www.drupal.org/project/imce)|[7.x-1.10](https://www.drupal.org/project/imce/releases/7.x-1.10)|[tar.gz (62.49 KB)](https://ftp.drupal.org/files/projects/imce-7.x-1.10.tar.gz) / [zip (72.82 KB)](https://ftp.drupal.org/files/projects/imce-7.x-1.10.zip)|-|
-|[Views](https://www.drupal.org/project/views)|[7.x-3.14](https://www.drupal.org/project/views/releases/7.x-3.14)|[tar.gz (1.58 MB)](https://ftp.drupal.org/files/projects/views-7.x-3.14.tar.gz) / [zip (1.82 MB)](https://ftp.drupal.org/files/projects/views-7.x-3.14.zip)|[Chaos tools](https://github.com/ma1oy/drupal-learning/wiki/development-modules#chaos-tools)|-|
+|[Views](https://www.drupal.org/project/views)|[7.x-3.14](https://www.drupal.org/project/views/releases/7.x-3.14)|[tar.gz (1.58 MB)](https://ftp.drupal.org/files/projects/views-7.x-3.14.tar.gz) / [zip (1.82 MB)](https://ftp.drupal.org/files/projects/views-7.x-3.14.zip)|[Chaos tools](https://github.com/ma1oy/drupal-learning/wiki/Development-modules#chaos-tools)|-|
 |[Wysiwyg](https://www.drupal.org/project/wysiwyg)|[7.x-2.2](https://www.drupal.org/project/wysiwyg/releases/7.x-2.2)|[tar.gz (76.4 KB)](https://ftp.drupal.org/files/projects/wysiwyg-7.x-2.2.tar.gz) / [zip (108.17 KB)](https://ftp.drupal.org/files/projects/wysiwyg-7.x-2.2.zip)|-|
