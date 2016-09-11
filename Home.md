@@ -1,9 +1,6 @@
-# DRUPAL EDUCATION
+# DRUPAL LEARNING
 
 Installed version of Drupal: 7.50
-
-## Coding standarts
-https://www.drupal.org/coding-standards
 
 ## Important modules
 
