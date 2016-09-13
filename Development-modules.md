@@ -2,9 +2,9 @@
 |----|:-----:|:-----:|------------|:---------:|
 |<a name="chaos-tools"></a>[Chaos tools](https://www.drupal.org/project/ctools)|[7.x-1.10](https://www.drupal.org/project/ctools/releases/7.x-1.10)|[tar.gz (420.12 KB)](https://ftp.drupal.org/files/projects/ctools-7.x-1.10.tar.gz) / [zip (647.63 KB)](https://ftp.drupal.org/files/projects/ctools-7.x-1.10.zip)|-|[>>>](#chaos-tools-description)
 |[Elysia Cron](https://www.drupal.org/project/elysia_cron)|[7.x-2.2](https://www.drupal.org/project/elysia_cron/releases/7.x-2.2)|[tar.gz (42.43 KB)](https://ftp.drupal.org/files/projects/elysia_cron-7.x-2.2.tar.gz) / [zip (49.52 KB)](https://ftp.drupal.org/files/projects/elysia_cron-7.x-2.2.zip)|-|
-|[Relation](https://www.drupal.org/project/relation)|[7.x-1.0](https://www.drupal.org/project/relation/releases/7.x-1.0)|[	tar.gz (69.79 KB)](https://ftp.drupal.org/files/projects/relation-7.x-1.0.tar.gz) / [zip (94.06 KB)](https://ftp.drupal.org/files/projects/relation-7.x-1.0.zip)|-|[>>](#relation-description)
+|[Relation](https://www.drupal.org/project/relation)|[7.x-1.0](https://www.drupal.org/project/relation/releases/7.x-1.0)|[	tar.gz (69.79 KB)](https://ftp.drupal.org/files/projects/relation-7.x-1.0.tar.gz) / [zip (94.06 KB)](https://ftp.drupal.org/files/projects/relation-7.x-1.0.zip)|-|[>>>](#relation-description)
 
-# <a name="chaos-tools-desription"></a> Chaos tools
+# <a name="chaos-tools-description"></a> Chaos tools
 This suite is primarily a set of APIs and tools to improve the developer experience. It also contains a module called the Page Manager whose job is to manage pages. In particular it manages panel pages, but as it grows it will be able to manage far more than just Panels.
 
 For the moment, it includes the following tools:
