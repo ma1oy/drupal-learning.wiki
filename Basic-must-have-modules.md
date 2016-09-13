@@ -1,5 +1,6 @@
 |Name|Version|Install|Requirements|
 |----|:-----:|:-----:|------------|
+|[Administration menu](https://www.drupal.org/project/admin_menu)|[7.x-3.0-rc5](https://www.drupal.org/project/admin_menu/releases/7.x-3.0-rc5)|[tar.gz (52.15 KB)](https://ftp.drupal.org/files/projects/admin_menu-7.x-3.0-rc5.tar.gz) / [zip (62.64 KB)](https://ftp.drupal.org/files/projects/admin_menu-7.x-3.0-rc5.zip)|-|
 |[IMCE](https://www.drupal.org/project/imce)|[7.x-1.10](https://www.drupal.org/project/imce/releases/7.x-1.10)|[tar.gz (62.49 KB)](https://ftp.drupal.org/files/projects/imce-7.x-1.10.tar.gz) / [zip (72.82 KB)](https://ftp.drupal.org/files/projects/imce-7.x-1.10.zip)|-|
 |[Nodequeue](https://www.drupal.org/project/nodequeue)|[7.x-2.1](https://www.drupal.org/project/nodequeue/releases/7.x-2.1)|[tar.gz (402.01 KB)](https://ftp.drupal.org/files/projects/nodequeue-7.x-2.1.tar.gz) / [zip (415.6 KB)](https://ftp.drupal.org/files/projects/nodequeue-7.x-2.1.zip)|-|
 |[Views](https://www.drupal.org/project/views)|[7.x-3.14](https://www.drupal.org/project/views/releases/7.x-3.14)|[tar.gz (1.58 MB)](https://ftp.drupal.org/files/projects/views-7.x-3.14.tar.gz) / [zip (1.82 MB)](https://ftp.drupal.org/files/projects/views-7.x-3.14.zip)|[Chaos tools](https://github.com/ma1oy/drupal-learning/wiki/Development-modules#chaos-tools)|-|
