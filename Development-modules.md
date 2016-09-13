@@ -1,5 +1,4 @@
 |Name|Version|Install|Requirements|
 |----|:-----:|:-----:|------------|
-|[Administration menu](https://www.drupal.org/project/admin_menu)|[7.x-3.0-rc5](https://www.drupal.org/project/admin_menu/releases/7.x-3.0-rc5)|[tar.gz (52.15 KB)](https://ftp.drupal.org/files/projects/admin_menu-7.x-3.0-rc5.tar.gz) / [zip (62.64 KB)](https://ftp.drupal.org/files/projects/admin_menu-7.x-3.0-rc5.zip)|-|
 |<a name="chaos-tools"></a>[Chaos tools](https://www.drupal.org/project/ctools)|[7.x-1.10](https://www.drupal.org/project/ctools/releases/7.x-1.10)|[tar.gz (420.12 KB)](https://ftp.drupal.org/files/projects/ctools-7.x-1.10.tar.gz) / [zip (647.63 KB)](https://ftp.drupal.org/files/projects/ctools-7.x-1.10.zip)|-|
 |[Elysia Cron](https://www.drupal.org/project/elysia_cron)|[7.x-2.2](https://www.drupal.org/project/elysia_cron/releases/7.x-2.2)|[tar.gz (42.43 KB)](https://ftp.drupal.org/files/projects/elysia_cron-7.x-2.2.tar.gz) / [zip (49.52 KB)](https://ftp.drupal.org/files/projects/elysia_cron-7.x-2.2.zip)|-|
